@@ -2,7 +2,7 @@
 
 Análisis de datos y modelamiento predictivo de la temporada 2026 de la Primera División de Chile. Responde dos preguntas: si existe una ventaja de localía medible y si es posible predecir el resultado de un partido a partir de la forma reciente de los equipos, sin usar información que no estaría disponible antes del partido.
 
-Trabajo final del curso Introducción a Data Science de la Universidad Católica del Norte, realizado por Benjamín Olmedo y Julián Vargas.
+Trabajo final del curso Introducción a Data Science de la Universidad Católica del Norte.
 
 ![Evolución de puntos](figs/05_evolucion_puntos.png)
 
